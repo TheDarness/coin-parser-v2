@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Crypto Control Center</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" type="image/png" href="/static/favicon.png">
+</head>
+
+<body>
+
+<header>
+<h1>Crypto Control Panel</h1>
+</header>
+
+<main class="container">
+
+<div class="card">
+<h3>Розрахунок курсу</h3>
+
+<div class="input-group">
+<input type="text" id="base" placeholder="Звідки (BTC)">
+<input type="text" id="quote" placeholder="Куди (UAH)">
+<input type="number" id="amount" placeholder="Кількість" value="1">
+</div>
+
+<button onclick="handleRequest('rate')">Бахнути запит</button>
+</div>
+
+
+<div class="card">
+<h3>Статистика ринку</h3>
+
+<div class="input-group">
+<input type="text" id="symbol" placeholder="Монета (ETH)">
+<input type="text" id="fiat" placeholder="Валюта (USD)" value="UAH">
+</div>
+
+<button onclick="handleRequest('stats')">Отримати статку</button>
+</div>
+
+<div id="result" class="result-display">
+Готовий до роботи...
+</div>
+
+</main>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
